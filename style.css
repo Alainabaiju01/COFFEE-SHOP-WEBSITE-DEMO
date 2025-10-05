@@ -1,0 +1,285 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+    background-color: bisque;
+   
+
+}
+
+
+#ASSIGNMENT{
+  width: 100%;
+  height: 100vh;
+  
+}
+
+.navbar{
+  border: solid;
+    margin-top: 40px;;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+   
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.navbar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 10px 40px;
+}
+.navbox {
+  text-align: center;
+}
+
+    
+
+.navbox{
+color: #370f0f;
+border: solid;
+border-color: rgb(62, 59, 54);
+padding: 0px 20px;
+margin-right: 1000px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+.listitem{
+    list-style: none;
+    display: inline;
+    margin: 0px 20px;
+    
+   
+
+}
+
+.links{
+    text-decoration: none;/* for removing underline */
+    color: #370f0f;
+    font-weight:70px;
+    font-weight: 900px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+
+}
+
+.links:hover {
+  color: #762323; /* color change for user action */
+  text-decoration: underline;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2x2 grid */
+  gap: 20px;
+  margin-right: 20px;
+  margin-left: 150px;
+  margin-top: 100px; /* keep your spacing */
+  
+ 
+}
+
+
+
+.heroimg img {
+ width: 80%;
+  height: 80%;
+  border-radius: 10px; /* optional for rounded corners */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+ 
+}
+
+.heroimg img:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.one{
+  display: flex;
+  align-items: center ; /* align at top */
+  justify-content: space-around;
+   background-image: url(./assests/backgorund.webp);
+
+}
+
+
+.oneimg{
+    margin-top: 250px;
+    margin-left: 200px;
+    margin-bottom: 100px;
+}
+
+.onecont{
+   
+    justify-content: center;
+    align-items: center;
+    margin-right: 40px;
+    border: solid;
+    
+}
+
+.onehead{
+    margin-top: 300px;
+    margin-right: 200px;
+    color: #370f0f;
+   align-items: center;
+}
+
+.onep{
+    list-style: none;
+    line-height: 1.2;
+    font-size: 20px;
+
+}
+.onewidth{
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  padding-bottom: 10px;
+  
+}
+
+.onebox{
+    margin-top: 5%;
+    color: #370f0f;
+    width: fit-content;
+    padding-left: 10px;
+    border: solid;
+    font-size: 25px;
+    font-weight: 10px;
+    color: #370f0f;
+   
+    
+
+
+}
+
+.two{
+  display: flex;
+  align-items: flex-start;  /* align at top */
+  justify-content: space-around;
+   background-image: url(./assests/backgorund.webp);
+
+}
+
+.twoimg{
+    position: sticky;
+    margin-top: 15pc;
+    margin-right: 20pc;
+    margin-bottom: 20pc;
+}
+.twocont{
+   
+    justify-content: center;
+    align-items: center;
+    margin-right: 40px;
+    border: solid;
+    margin-top: 250px;
+    margin-bottom: 200px;
+    
+}
+.twohead{
+    margin-top: 300px;
+    margin-right: 200px;
+    color: #370f0f;
+}
+
+.twop{
+    list-style: none;
+    line-height: 1.2;
+    font-size: 20px;
+
+}
+
+.twobox{
+    margin-top: 5%;
+    color: #370f0f;
+    width: fit-content;
+    padding-left: 10px;
+    border: solid;
+    font-size: 25px;
+    font-weight: 10px;
+    color: #370f0f;
+   
+}
+
+
+
+.three{
+      display: flex;
+      align-items: flex-start;  /* align at top */
+      justify-content: space-around;
+      margin-top: -250px;
+      margin-left: 10px;
+       background-image: url(./assests/backgorund.webp);
+}
+.threecont{
+ 
+   
+    justify-content: center;
+    align-items: center;
+    margin-right: 40px;
+    border: solid;
+    margin-top: 250px;
+    
+}
+
+.threehead{
+    margin-top: 300px;
+    margin-right: 200px;
+    color: #370f0f;
+}
+
+.threep{
+    list-style: none;
+    line-height: 1.2;
+    font-size: 20px;
+
+}
+
+.threebox{
+    margin-top: 5%;
+    color: #370f0f;
+    width: fit-content;
+    padding-left: 10px;
+    border: solid;
+    font-size: 15px;
+    font-weight: 10px;
+    color: #370f0f;
+    
+
+
+}
+.threeimg{
+    position: sticky;
+    margin-top: 15pc;
+    margin-right: 20pc;
+    margin-bottom: 20pc;
+}
+#last {
+  background-color:#e9e0e0;
+  color: rgb(56, 52, 52);
+  text-align: center;
+  padding: 20px;
+  font-size: large;
+  border:solid;
+  background: none;
+}
+
+.contact i {
+  margin: 0 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.contact i:hover {
+  color: #ff9800; /* hover effect */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
